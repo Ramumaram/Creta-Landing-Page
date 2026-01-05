@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyundai</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg   fixed-top ">
+            <div class="container d-flex justify-content-between align-items-center">
+
+                <div class="logo">
+                    <a href="#"><img src="assets/logo.png" alt=""></a>
+                </div>
+
+                <!-- TOGGLER -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- RIGHT SIDE LINKS -->
+                <div class="collapse navbar-collapse" id="navMenu">
+
+                    <ul class="navbar-nav ms-auto d-flex align-items-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#navMenu">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#specifications">Specifications</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#gallery">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#variants">Variants</a>
+                        </li>
+
+                        <li class="nav-item ms-3">
+                            <button class="btn-primary" data-bs-toggle="modal" data-bs-target="#bookModal">Book Test
+                                Drive</button>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+    <section class="  py-3">
+        <div id="carousel" class="carousel slide py-5" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active py-2">
+                    <img src="assets/img1.avif" alt="...">
+                    <div
+                        class="carousel-caption d-flex justify-content-center align-items-center flex-column top-0 left-0">
+                        <h1>Hyundai Creta</h1>
+                        <p>The Ultimate SUV for Comfort, Performance & Style</p>
+                        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#bookModal">Book a Test
+                            Drive</button>
+                    </div>
+                </div>
+                <div class="carousel-item py-2">
+                    <img src="assets/img2.avif" alt="...">
+                    <div
+                        class="carousel-caption d-flex justify-content-center align-items-center flex-column top-0 left-0">
+                        <h1>Hyundai Creta</h1>
+                        <p>Drive More. Worry Less.</p>
+                        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#bookModal">Book a Test
+                            Drive</button>
+                    </div>
+                </div>
+                <div class="carousel-item py-2">
+                    <img src="assets/img3.jpg" alt="...">
+                    <div
+                        class="carousel-caption d-flex justify-content-center align-items-center flex-column top-0 left-0">
+                        <h1>Hyundai Creta</h1>
+                        <ul class="text-start">
+                            <li>Smarter Drives with Advanced Technology</li>
+                            <li>Connected, Intelligent, Effortless</li>
+                            <li>Innovation That Drives You</li>
+                        </ul>
+                        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#bookModal">Book a Test
+                            Drive</button>
+                    </div>
+                </div>
+                <div class="carousel-item py-2">
+                    <img src="assets/img4.avif" alt="...">
+                    <div
+                        class="carousel-caption d-flex justify-content-center align-items-center flex-column top-0 left-0">
+                        <h1>Hyundai Creta</h1>
+                        <p>Smooth Drives. Strong Performance.</p>
+                        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#bookModal">Book a Test
+                            Drive</button>
+                    </div>
+                </div>
+                <div class="carousel-item py-2">
+                    <img src="assets/img5.avif" alt="...">
+                    <div
+                        class="carousel-caption d-flex justify-content-center align-items-center flex-column top-0 left-0">
+                        <h1>Hyundai Creta</h1>
+                        <p>The New Hyundai Creta — Live the Ultimate SUV Life</p>
+                        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#bookModal">Book a Test
+                            Drive</button>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <section class="container py-3" id="features">
+        <h2 class="text-center py-5 fw-bold">Hyundai Creta <span class="text-danger ">Features</span> </h2>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="card h-100 shadow-sm feature-card text-center p-3">
+                    <div class="feature">
+                        <img src="assets/engine.webp" class="card-img-top" alt="Engine">
+                    </div>
+                    <div class="card-body text-center">
+                        <i class="bi bi-speedometer2 fs-1 text-primary mb-3"></i>
+                        <h5 class="card-title fw-bold">Powerful Engine</h5>
+                        <p class="card-text text-muted">
+                            1.5L Petrol & Diesel engines for responsive and smooth driving.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="card h-100 shadow-sm feature-card text-center p-3">
+                    <div class="feature">
+                        <img src="assets/safety.avif" class="card-img-top" alt="Engine">
+                    </div>
+                    <div class="card-body text-center">
+                        <i class="bi bi-shield-lock-fill fs-1 text-primary mb-3"></i>
+                        <h5 class="card-title fw-bold">Advanced Safety</h5>
+                        <p class="card-text text-muted">
+                            6 airbags, ESC, ABS, HAC & various safety assists.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="card h-100 shadow-sm feature-card text-center p-3">
+                    <div class="feature">
+                        <img src="assets/sunroof.avif" class="card-img-top" alt="Engine">
+                    </div>
+                    <div class="card-body text-center">
+                        <i class="bi bi-sun fs-1 text-primary mb-3"></i>
+                        <h5 class="card-title fw-bold">Panoramic Sunroof</h5>
+                        <p class="card-text text-muted">
+                            Large sunroof for a brighter and premium cabin experience.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="card h-100 shadow-sm feature-card text-center p-3">
+                    <div class="feature">
+                        <img src="assets/screen.avif" class="card-img-top" alt="Engine">
+                    </div>
+
+                    <div class="card-body text-center">
+                        <i class="bi bi-tablet-fill fs-1 text-primary mb-3"></i>
+                        <h5 class="card-title fw-bold">10.25” Touchscreen</h5>
+                        <p class="card-text text-muted">
+                            Smart infotainment system with seamless navigation & connectivity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr>
+    <section class="container py-5 " id="specifications">
+        <h2 class="text-center py-5"><span class="text-danger fw-bold">S</span>pecifications</h2>
+        <table class="spec-table table-striped table-bordered text-center w-50  align-middle" cellpadding="10px"
+            align="center">
+            <tr>
+                <td class="title">Engine</td>
+                <td>1.5L MPi / 1.5L CRDi</td>
+            </tr>
+            <tr>
+                <td class="title">Power</td>
+                <td>113 - 158 HP</td>
+            </tr>
+            <tr>
+                <td class="title">Mileage</td>
+                <td>17-21 km/l</td>
+            </tr>
+            <tr>
+                <td class="title">Transmission</td>
+                <td>6-Speed MT / IVT / 7-DCT</td>
+            </tr>
+        </table>
+    </section>
+    <hr>
+    <section class="py-5" id="gallery">
+        <div class="container">
+            <h2 class="text-center py-5"><span class="text-danger fw-bold">G</span>allery</h2>
+            <div class="row g-5">
+                <div class=" feature col-sm-6 col-md-4">
+                    <img src="assets/gallery5.webp" class="w-100 h-100  rounded">
+                </div>
+                <div class="feature col-sm-6 col-md-4">
+                    <img src="assets/gallery2.avif" class="w-100 h-100 rounded">
+                </div>
+                <div class="feature col-sm-6 col-md-4">
+                    <img src="assets/gallery3.jpg" class="w-100 h-100 rounded">
+                </div>
+                <div class="feature col-sm-6 col-md-4">
+                    <img src="assets/gallery4.jpg" class="w-100 h-100 rounded">
+                </div>
+                <div class="feature col-sm-6 col-md-4">
+                    <img src="assets/gallery6.avif" class="w-100 h-100 rounded">
+                </div>
+                <div class="feature col-sm-6 col-md-4">
+                    <img src="assets/car1.avif" class="w-100 h-100 rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr>
+    <section class="container py-5" id="variants">
+        <h3 class="text-center py-5">Explore Other <span class="text-danger">Models</span> - Book a Test Drive Today
+        </h3>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="car-card card h-100">
+                    <div class="card-header">
+                        <img src="assets/car1.avif" alt="Creta Car">
+                    </div>
+
+                    <div class="card-body">
+                        <h2 class="car-title">Creta</h2>
+                        <p class="car-price">Starts from ₹ 10 72 589</p>
+
+                        <div class="card-buttons">
+                            <button class="btn-primary" data-bs-toggle="modal" data-bs-target="#bookModal">Book Test
+                                Drive</button>
+                            <button class="btn-outline" data-bs-toggle="modal" data-bs-target="#creta">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="car-card card h-100">
+                    <div class="card-header">
+                        <img src="assets/car2.avif" alt="Creta Car">
+                    </div>
+
+                    <div class="card-body">
+                        <h2 class="car-title">Creta N Line</h2>
+                        <p class="car-price">Starts from ₹ Starts from ₹ 17 82 628</p>
+
+                        <div class="card-buttons">
+                            <button class="btn-primary" data-bs-toggle="modal" data-bs-target="#bookModal">Book Test
+                                Drive</button>
+                            <button class="btn-outline" data-bs-toggle="modal"
+                                data-bs-target="#creta-n">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="car-card card h-100">
+                    <div class="card-header">
+                        <img src="assets/car3.avif" alt="Creta Car">
+                    </div>
+
+                    <div class="card-body">
+                        <h2 class="car-title">Creta Electric</h2>
+                        <p class="car-price">Starts from ₹ 18 02 200</p>
+
+                        <div class="card-buttons">
+                            <button class="btn-primary" data-bs-toggle="modal" data-bs-target="#bookModal">Book Test
+                                Drive</button>
+                            <button class="btn-outline" data-bs-toggle="modal"
+                                data-bs-target="#creta-e">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="modal" id="bookModal" data-bs-backdrop="static">
+        <div class="modal-dialog ">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Book Test Drive</h2>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="testDriveForm" novalidate>
+
+                        <div class="form-floating">
+                            <input type="text" id="name" class="form-control mb-3" placeholder="Name">
+                            <label for="name">Name</label>
+                            <div class="error-msg text-danger small"></div>
+                        </div>
+
+                        <div class="form-floating">
+                            <input type="text" id="mobile" class="form-control mb-3" placeholder="Mobile">
+                            <label for="mobile">Mobile</label>
+                            <div class="error-msg text-danger small"></div>
+                        </div>
+
+                        <div class="form-floating">
+                            <input type="text" id="email" class="form-control mb-3" placeholder="Email">
+                            <label for="email">Email Address</label>
+                            <div class="error-msg text-danger small"></div>
+                        </div>
+
+                        <div class="form-floating">
+                            <input type="text" id="state" class="form-control mb-3" placeholder="State">
+                            <label for="state">State</label>
+                            <div class="error-msg text-danger small"></div>
+                        </div>
+
+                        <div class="form-floating">
+                            <input type="text" id="city" class="form-control mb-3" placeholder="City">
+                            <label for="city">City</label>
+                            <div class="error-msg text-danger small"></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">Submit</button>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="creta" data-bs-backdrop="static">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Creta</h2>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="assets/car1.avif" alt="">
+                    <ul>
+                        <li>Starting Price: ₹10.72 lakh (ex-showroom)</li>
+                        <li>Available in Petrol & Diesel</li>
+                        <li>5-Seater Premium SUV</li>
+                        <li>3 Engine Options</li>
+                        <li>Manual / Automatic Transmissions</li>
+                        <li>Petrol: 17.4 km/l (approx.)</li>
+                        <li>Diesel: 21.8 km/l (approx.)</li>
+                        <li>Panoramic Sunroof</li>
+                        <li>10.25-inch Touchscreen Display</li>
+                        <li>Digital Instrument Cluster</li>
+                        <li>Ventilated Front Seats</li>
+                        <li>Bose Premium Sound System</li>
+                        <li>Ambient Lighting</li>
+                        <li>Dual-Zone Climate Control</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="creta-n" data-bs-backdrop="static">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Creta</h2>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="assets/car2.avif" alt="">
+                    <ul>
+                        <li>Starting Price: ₹17.82 lakh (ex-showroom)</li>
+                        <li>Available in Petrol only</li>
+                        <li>Sporty 5-Seater SUV</li>
+                        <li>Turbocharged Engine for high performance</li>
+                        <li>Automatic Transmission Standard</li>
+                        <li>Petrol: 16–17 km/l (approx.)</li>
+                        <li>6 Airbags</li>
+                        <li>Electronic Stability Control (ESC)</li>
+                        <li>Hill Assist Control</li>
+                        <li>ABS with EBD</li>
+                        <li>Rear Parking Sensors</li>
+                        <li>360° Camera</li>
+                        <li>ADAS Level 2 (Lane Assist, Forward Collision Warning, etc.)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="creta-e" data-bs-backdrop="static">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Creta</h2>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="assets/car3.avif" alt="">
+                    <ul>
+                        <li>Powertrain: Fully Electric EV</li>
+                        <li>Body Type: 5‑Seater SUV (Compact / Mid‑Size)</li>
+                        <li>Maximum Range (WLTP‑equiv.): ~ 450 – 520 km per full charge</li>
+                        <li>Battery: ~ 65 – 70 kWh Lithium‑Ion Battery Pack</li>
+                        <li>Fast‑Charging: 0 – 80% in ~ 30–35 minutes (DC Fast Charger)</li>
+                        <li>Home/AC Charging: 0 – 100% in ~ 7–8 hours (Standard 7 kW / 11 kW charger)</li>
+                        <li>Battery Capacity: 65 – 70 kWh</li>
+                        <li>Estimated Range: 450 – 520 km (WLTP equivalent)</li>
+                        <li>Charging Options:
+                            <ul>
+                                <li>AC Charger (7 kW / 11 kW) — full charge in ~7–8 hours</li>
+                                <li>DC Fast Charger (50 kW+) — 0–80% in ~30–35 min</li>
+                            </ul>
+                        </li>
+                        <li>Regenerative Braking: 3‑stage regen with adjustable levels</li>
+                        <li>Battery Warranty (Speculative): 8 years / 1,60,000 km</li>
+                        <li>6 Airbags (front, side, curtain)</li>
+                        <li>ABS with EBD + ESC (Electronic Stability Control)</li>
+                        <li>Traction Control + Hill‑Start Assist + Hill‑Descent Control</li>
+                        <li>ADAS Level 2 (Adaptive Cruise Control, Lane Keep Assist, Automatic Emergency Braking,
+                            Blind‑Spot Detection)</li>
+                        <li>Battery Protection System (Thermal Management, Short-circuit protection)</li>
+                        <li>Tyre Pressure Monitoring System (TPMS)</li>
+                        <li>360° Camera + Parking Sensors (front & rear)</li>
+                        <li>Regenerative Braking with Auto‑Hold when stationary</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <section class="container maps bg-light  py-5" id="contact">
+        <div class="row py-5">
+
+            <div class="col-lg-6">
+                <h2>
+                    <span class="text-danger">H</span><span class="text-black">yundai</span>
+                    <span class="text-danger">S</span><span class="text-black">howrooms</span>
+                </h2>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d3201550.331931774!2d77.3997203!3d17.7772092!3m2!1i1024!2i768!4f13.1!2m1!1slocations%20of%20hyundai%20service%20center%20in%20maps!5e1!3m2!1sen!2sin!4v1765262483223!5m2!1sen!2sin"
+                    width="600" height="470" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="col-lg-6">
+                <h2 class="text-center"><span class="text-danger">C</span><span class="text-black">ontact</span></h2>
+
+
+                <form id="carForm" novalidate>
+
+                    <input type="text" id="name" placeholder="Name" class="form-control mb-2">
+                    <div class="error-msg text-danger small mb-2"></div>
+
+                    <input type="text" id="mobile" placeholder="Mobile" class="form-control mb-2">
+                    <div class="error-msg text-danger small mb-2"></div>
+
+                    <input type="text" id="email" placeholder="Email Address" class="form-control mb-2">
+                    <div class="error-msg text-danger small mb-2"></div>
+
+                    <select id="carModel" class="form-select mb-2">
+                        <option hidden value="">Select Car Model</option>
+                        <option value="Creta">Creta</option>
+                        <option value="Creta N line">Creta N line</option>
+                        <option value="Creta Electric">Creta Electric</option>
+                    </select>
+                    <div class="error-msg text-danger small mb-2"></div>
+
+                    <input type="text" id="state" placeholder="State" class="form-control mb-2">
+                    <div class="error-msg text-danger small mb-2"></div>
+
+                    <input type="text" id="city" placeholder="City" class="form-control mb-2">
+                    <div class="error-msg text-danger small mb-2"></div>
+
+                    <input type="text" id="pincode" placeholder="Pincode" class="form-control mb-2">
+                    <div class="error-msg text-danger small mb-2"></div>
+
+                    <textarea id="comment" placeholder="Comment" class="form-control mb-2"
+                        style="height:100px;"></textarea>
+                    <div class="error-msg text-danger small mb-2"></div>
+
+                    <button type="submit" class="btn btn-warning text-white w-100 mt-2">Submit</button>
+
+                </form>
+
+
+            </div>
+    </section>
+    <footer class="footer py-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h2 class="text-primary">Hyundai Creta</h2>
+                    <p>The Ultimate SUV Experience</p>
+                </div>
+                <div class="col-md-3">
+                    <h3 class="foot">Quick Links</h3>
+                    <ul class="list-unstyled line">
+                        <li><a href="#specifications">Overview</a></li>
+                        <li><a href="#variants">Variants</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Test Drive</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h3 class="foot">Support</h3>
+                    <ul class="list-unstyled line">
+                        <li><a href="#">Service Centers</a></li>
+                        <li><a href="#">Brochure Download</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h3 class="foot">Contact</h3>
+                    <p>📍 Hyundai Motors, India</p>
+                    <p>📞 +91 98765 43210</p>
+                    <p>✉️ support@hyundaicreta.com</p>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <section class="d-flex justify-content-between">
+            <p>© 2025 Hyundai Creta | All Rights Reserved</p>
+            <p>Designed and developed by Ramu Reddy</p>
+        </section>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
